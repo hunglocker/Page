@@ -1,0 +1,20 @@
+.City__name {
+    color: #FF4500;
+
+}
+.Strong__popular {
+    color: #FF4500;
+}
+.Span__name {
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    
+}
+.List__main {
+    list-style: none;
+    border: 1px solid orangered;
+    padding: 0;
+    margin: 0;
+    min-width: 150px;
+}

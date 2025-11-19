@@ -1,0 +1,19 @@
+.ChangeColor {
+    color: red;
+}
+.WayColor {
+    color: blue;
+}
+.MainColor {
+    background: aqua;
+}
+.FullColor {
+    background-color: black;
+    height: 100vh;
+}
+.WhiteColor {
+    color: white;
+    font-weight: 100;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
